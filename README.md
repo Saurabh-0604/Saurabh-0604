@@ -1,29 +1,8 @@
 # 💫 About Me:
 👋 Hi, I'm Saurabh<br>🎓 Student passionate about Web Development & Machine Learning<br>🌱- 💻 Building full-stack web applications<br>- 🤖 Exploring Machine Learning & AI<br>- ☁️ Learning Cloud Computing and DevOps<br>- 📚 Currently mastering:<br>  - React.js<br>  - Node.js<br>  - Docker<br>  - AWS<br>  - Kubernetes
-## Tech Stack
 
-### Web Development
-- HTML, CSS, JavaScript
-- React.js
-- Node.js
-- Express.js
-- MongoDB
 
-### Machine Learning
-- Python
-- NumPy
-- Pandas
-- Scikit-Learn
-- TensorFlow
-
-### Cloud & DevOps
-- Docker
-- Kubernetes
-- AWS
-- GitHub Actions
-- Linux
-
-## Current Goals
+### Current Goals
 - Build scalable full-stack applications
 - Deploy ML models on cloud
 - Master DevOps pipelines
